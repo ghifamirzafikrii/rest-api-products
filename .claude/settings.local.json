@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "additionalDirectories": [
+      "\\app\\product-api",
+      "c:\\app\\product-api"
+    ],
+    "allow": [
+      "Bash(npm install *)"
+    ]
+  }
+}
